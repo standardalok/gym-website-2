@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Terms of Service | Iron & Oak Fitness</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml" />
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+<style>
+  .legal{padding:7rem 0 5rem}
+  .legal h1{font-size:clamp(2rem,6vw,2.8rem);margin-bottom:1.5rem}
+  .legal h2{font-family:var(--sans);text-transform:none;font-size:1.2rem;font-weight:800;margin:2rem 0 .6rem;letter-spacing:0}
+  .legal p,.legal li{color:var(--muted);font-size:.98rem;margin-bottom:.8rem}
+  .legal ul{padding-left:1.3rem}
+  .back{display:inline-block;margin-bottom:2rem}
+  .notice{background:var(--surface);border:1px solid rgba(255,107,26,.4);border-radius:14px;padding:1rem 1.2rem;margin-bottom:2.5rem;font-size:.88rem;color:var(--text)}
+</style>
+</head>
+<body>
+<main class="wrap legal">
+  <a class="back link" href="index.html">← Back to site</a>
+  <h1>Terms of Service</h1>
+  <div class="notice"><strong>Template notice:</strong> this is a generic starting point, not legal advice. Have it reviewed by a local lawyer, particularly the liability waiver — gyms typically need a signed physical/digital waiver in addition to this page.</div>
+
+  <h2>Membership</h2>
+  <p>Membership plans, pricing and cancellation terms are as described on the <a class="link" href="index.html#pricing">Pricing page</a> at the time of signup. <span data-cfg="business.fullName">Iron & Oak Fitness Club</span> reserves the right to update pricing for future billing periods with reasonable notice.</p>
+
+  <h2>Assumption of risk</h2>
+  <p>Physical exercise carries inherent risk of injury. By using our facilities and classes, you confirm you are physically able to participate and voluntarily assume that risk. Please consult a physician before beginning any new exercise program.</p>
+
+  <h2>Code of conduct</h2>
+  <ul>
+    <li>Treat staff, coaches and fellow members respectfully.</li>
+    <li>Re-rack weights and wipe down equipment after use.</li>
+    <li>Follow posted class and facility rules.</li>
+  </ul>
+
+  <h2>Cancellation</h2>
+  <p>Monthly memberships can be cancelled at any time with no penalty, effective at the end of the current billing period, by contacting us at <span data-cfg="business.email">hello@ironandoak.fit</span>.</p>
+
+  <h2>Limitation of liability</h2>
+  <p>To the fullest extent permitted by law, <span data-cfg="business.fullName">Iron & Oak Fitness Club</span> is not liable for indirect or incidental damages arising from use of the facility, beyond what is required by local law.</p>
+
+  <h2>Contact</h2>
+  <p><span data-cfg="business.fullName">Iron & Oak Fitness Club</span> — <span data-cfg="business.address">24 Foundry Lane, Riverside District</span> — <span data-cfg="business.email">hello@ironandoak.fit</span></p>
+</main>
+<script src="config.js"></script>
+<script>
+  const CFG = window.SITE_CONFIG || {};
+  document.querySelectorAll('[data-cfg]').forEach((el) => {
+    const val = el.dataset.cfg.split('.').reduce((v,k)=>v&&v[k], CFG);
+    if (val != null) el.textContent = val;
+  });
+</script>
+</body>
+</html>
